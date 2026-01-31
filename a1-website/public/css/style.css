@@ -1,0 +1,462 @@
+/*
+ * Style for Real Madrid Website
+ * Author: Mustafa Tamer (mt223im)
+ * Description: Lint-free and optimized stylesheet for the Real Madrid website.
+ */
+
+/* General Reset and Base Styling */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #d2e0da;
+  color: #010508;
+  line-height: 1.6;
+  margin: 0;
+  padding: 20px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Content Section */
+.content-section {
+  background-color: white;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 800px;
+  width: 90%;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  overflow: hidden;
+}
+
+
+img {
+  max-width: 100%; /* Ensures images scale down */
+  height: auto;
+  border-radius: 8px;
+  display: block;
+  margin: 15px 0;
+}
+
+.content-section img {
+  max-width: 45%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  shape-margin: 1rem;
+}
+.course-image {
+  float: left;
+  margin-right: 1.5rem;
+  margin-bottom: 1rem;
+  shape-outside: margin-box;
+  max-width: 50%;
+  border-radius: 20px;
+  height: auto;
+  max-height: 400px;
+}
+.float-left {
+  float: left;
+  margin-right: 1.5rem;
+  margin-bottom: 1rem;
+
+  shape-outside: margin-box;
+}
+
+.float-right {
+  float: right;
+  margin-left: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.section-title {
+  color: #00529f;
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.section-text {
+  line-height: 1.6;
+  text-align: justify;
+}
+
+/* Clear float */
+.content-section::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Byline */
+.byline {
+  margin-top: 3rem;
+  padding: 1rem;
+  border: 2px solid #00529f;
+  border-radius: 8px;
+  background-color: #718598;
+}
+.byline h3 {
+  color: yellow;
+  text-align: left;
+}
+.author-title {
+  color: gold;
+}
+.author-bio {
+  color: rgb(0, 0, 0);
+}
+/* Aside */
+.aside-column {
+  flex: 1;
+  background-color: #e8f1f8;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+
+.aside-column h2 {
+  color: #003366;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  margin-bottom: 10px;
+}
+
+ul li a {
+  text-decoration: none;
+  color: #ddf168;
+}
+
+ul li a:hover {
+  text-decoration: underline;
+  color: #003366;
+}
+
+
+
+.aside-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.aside-column li {
+  margin-bottom: 10px;
+}
+
+.navbar ul li a {
+  text-decoration: none;
+  color: #ffd700;
+  font-size: 1.1em;
+  font-weight: bold;
+  border-radius: 5px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  padding: 5px 10px;
+}
+
+
+.navbar ul li a:hover {
+  background-color: #ffd700;
+  color: #333;
+}
+
+.aside-column.navbar ul li a:hover {
+  color: #0066cc;
+  text-decoration: none;
+}
+
+
+/* Two-Column Layout */
+.two-column-layout {
+  display: flex;
+  gap: 20px; /* Adds space between the two columns */
+  margin: 20px auto;
+  max-width: 1200px;
+  width: 90%; /* Makes the layout responsive by default */
+}
+
+/* Main Content */
+.main-column {
+  flex: 3;
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+.main-column h2 {
+  color: #003366;
+}
+
+.main-column p {
+  margin-bottom: 15px;
+}
+.form-container {
+  background-color: #fff;
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.form-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #14274e;
+}
+
+.payment-form label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.payment-form input,
+.payment-form select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.payment-form button {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  background-color: #394867;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.payment-form button:hover {
+  background-color: #14274e;
+}
+
+/* Responsive Styles */
+@media screen and (max-width: 768px) {
+  .navbar ul {
+    flex-direction: column;
+  }
+
+  .navbar ul li {
+    margin-bottom: 10px;
+  }
+
+  footer {
+    flex-direction: column;
+  }
+
+  footer div {
+    margin-bottom: 10px;
+  }
+}
+
+/* ************************************************ */
+/* responsive header */
+/* ************************************************* */
+
+.site-header {
+  background-image: url("../resources/Screenshot\ 2024-11-20\ 222318.jpg");
+  width: 100%;
+  height: 300px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-left: 30px;
+  color: #ffd700;
+  background-color: #466287;
+  flex-wrap: wrap;
+}
+
+/* Navbar */
+.navbar {
+  margin-top: 15px;
+  background-color: #466287;
+  text-align: center;
+  padding: 10px 0;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.navbar ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  justify-content: center;
+  gap: 20px;
+}
+
+
+
+
+.site-header h1 {
+  font-size: 2rem;
+  margin: 0;
+}
+
+.navbar ul li {
+  margin: 0;
+}
+/* Hamburger Button */
+.hamburger {
+  position: fixed; /* Fixed in the top-right corner */
+  top: 20px;
+  right: 20px;
+  z-index: 1100; /* Ensure it appears above other elements */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around; /* Distribute lines evenly */
+  width: 35px; /* Slightly wider */
+  height: 30px; /* Taller to accommodate lines */
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  transition: transform 0.3s ease;
+}
+
+.hamburger span {
+  display: block;
+  width: 100%; /* Matches the width of the button */
+  height: 4px; /* Thicker lines */
+  background-color: #ffd700; /* Gold color to match the Real Madrid theme */
+  border-radius: 5px; /* Rounded edges for smoother appearance */
+  transition: transform 0.3s, opacity 0.3s, background-color 0.3s ease;
+}
+@media screen and (min-width: 769px) {
+  .hamburger {
+    display: none; /* Hide the hamburger button */
+  }
+
+}
+@media screen and (max-width: 768px) {
+  .navbar {
+    display: none; /* Hide navigation by default */
+    position: fixed; /* Fixed position to cover entire screen */
+    top: 0;
+    left: 0;
+    width: 100vw; /* Full viewport width */
+    height: 100vh; /* Full viewport height */
+    background-color: rgba(70, 98, 135, 0.95); /* Semi-transparent background */
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px; /* Space between links */
+    z-index: 1000; /* Ensure it appears above other elements */
+    padding: 0;
+  }
+  .nav-list {
+    flex-direction: column;
+  }
+
+  .hamburger {
+    display: flex; /* Show hamburger menu on smaller screens */
+  }
+
+  .navbar.active {
+    display: flex; /* Show navigation when active */
+  }
+
+  .hamburger.active span:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+  }
+
+  .hamburger.active span:nth-child(2) {
+    opacity: 0; /* Hide the middle line */
+  }
+
+  .hamburger.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -5px);
+  }
+}
+
+/* ************************************************ */
+/* responsive footer */
+/* ************************************************* */
+/* Footer Styles */
+
+.footer {
+  display: flex;
+  justify-content: space-around;
+  padding: 20px;
+  background-color: #67719e;
+  color: white;
+}
+
+footer.navbar ul {
+  list-style: none;
+  padding: 0;
+}
+
+footer.aside-column ul li {
+  margin-bottom: 10px;
+}
+
+footer.navbar.aside-column ul li a:hover {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+
+
+footer.aside-column.navbar ul li a:hover {
+  color: lightskyblue;
+}
+
+.footer div {
+  flex: 1; /* Equal width for each section */
+  text-align: center;
+}
+
+@media screen and (max-width: 768px) {
+  .footer {
+    flex-direction: column; /* Stack footer sections vertically */
+    align-items: center; /* Center align the sections */
+  }
+
+  .footer div {
+    margin-bottom: 15px; /* Add spacing between sections */
+  }
+}
+
+
+
+
+@media screen and (max-width: 768px) {
+  .two-column-layout {
+    flex-direction: column; /* Stack the columns vertically */
+  }
+
+  .main-column,
+  .aside-column {
+    width: 100%; /* Full-width for each column */
+  }
+
+  .main-column img {
+    margin: 15px auto; /* Center images in the main column */
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .main-column p,
+  .aside-column ul li {
+    font-size: 0.9rem; /* Slightly smaller text for smaller screens */
+  }
+}

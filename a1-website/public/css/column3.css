@@ -1,0 +1,68 @@
+.container {
+  display: flex;
+  gap: 20px; /* Adds space between columns */
+  margin: 20px auto;
+  max-width: 1200px;
+  width: 90%; /* Makes it responsive by default */
+}
+
+.side-column,
+.main-column {
+  flex: 1; /* Flex-grow: Allows equal distribution of width */
+  background-color: #f8f8f8; /* Light background for columns */
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.main-column {
+  flex: 2; /* Center column is wider */
+}
+
+.quick-links {
+  list-style: none;
+  padding: 0;
+}
+
+.quick-links li {
+  margin-bottom: 10px;
+}
+
+.quick-links a {
+  text-decoration: none;
+  color: #00529F;
+}
+
+.quick-links a:hover {
+  text-decoration: underline;
+  color: #003366;
+}
+
+.feature-box {
+  margin-top: 20px;
+  padding: 15px;
+  background-color: #e8f1f8;
+  border-radius: 5px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+img {
+  max-width: 100%;
+  border-radius: 8px;
+  display: block;
+  margin: 15px 0;
+}
+@media screen and (max-width: 768px) {
+  .container {
+    flex-direction: column; /* Stacks all columns vertically */
+  }
+
+  .side-column,
+  .main-column {
+    width: 100%; /* Full width for stacked layout */
+  }
+
+  img {
+    margin: 15px auto; /* Centers images when stacked */
+  }
+}  

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Real Madrid C.F.</title>
+    <link rel="stylesheet" href="./css/column3.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="icon" type="image/x-icon" href="./resources/logo.jpg" />
+  </head>
+  <body>
+    <div id="header"></div>
+    
+    <div class="container">
+      <!-- Left Side Column -->
+      <aside class="side-column">
+        <h2>Quick Links</h2>
+        <ul class="quick-links">
+          <li><a href="#">Getting Started</a></li>
+          <li><a href="#">Documentation</a></li>
+          <li><a href="#">Resources</a></li>
+          <li><a href="#">Community</a></li>
+          <li><a href="#">Support</a></li>
+        </ul>
+
+        <div class="feature-box">
+          <h3>Upcoming Events</h3>
+          <p>Web Dev Workshop - Dec 15</p>
+          <p>Code Review Session - Dec 20</p>
+        </div>
+
+        <img
+          src="../resources/coding-workshop-isolated-concept-vector-600nw-2430956817.jpg"
+          alt="Programming workshop"
+        />
+      </aside>
+
+      <!-- Main Center Column -->
+      <main class="main-column">
+        <h2>My Thoughts and Expectations</h2>
+        <p>
+          This course has been an exciting journey into the world of web
+          development. Learning HTML, CSS, and JavaScript has helped me build a
+          strong foundation for creating websites. I appreciate how the
+          assignments encourage creativity and practical application of
+          concepts.
+        </p>
+        <p>
+          My expectation is to master the fundamentals and gain the confidence
+          to design modern, responsive, and user-friendly websites. I'm also
+          looking forward to exploring advanced techniques in web development
+          and applying them in real-world projects.
+        </p>
+        <img
+          src="../resources/webbserverprogrammering-1.jpg"
+          alt="Web Development Concept"
+          class="course-image"
+        />
+      </main>
+
+      <!-- Right Side Column -->
+      <aside class="side-column">
+        <h2>Latest News</h2>
+        <div class="feature-box">
+          <h3>New Course Alert!</h3>
+          <p>Advanced JavaScript Patterns</p>
+        </div>
+
+        <h3>Tips&Tricks</h3>
+        <ul class="quick-links">
+          <li><a href="#">CSS Grid Mastery</a></li>
+          <li><a href="#">JavaScript Best Practices</a></li>
+          <li><a href="#">Responsive Design Tips</a></li>
+        </ul>
+
+        <div class="feature-box">
+          <h3>Student Spotlight</h3>
+          <p>Meet our top performers and get inspired by their journey.</p>
+        </div>
+      </aside>
+    </div>
+
+    <div id="footer"></div>
+    
+    <script>
+      // Load the header
+      fetch("./header.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.getElementById("header").innerHTML = data;
+
+          // Now add the event listeners after header is loaded
+          const hamburger = document.querySelector(".hamburger");
+          const navbar = document.querySelector(".navbar");
+
+          if (hamburger && navbar) {
+            hamburger.addEventListener("click", () => {
+              navbar.classList.toggle("active");
+              hamburger.classList.toggle("active");
+            });
+          } else {
+            console.error(
+              "Hamburger or navbar not found after loading header!"
+            );
+          }
+        })
+        .catch((error) => console.error("Error loading header:", error));
+
+      // Load the footer
+      fetch("./footer.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.getElementById("footer").innerHTML = data;
+        });
+
+
+    </script>
+
+  </body>
+</html>
